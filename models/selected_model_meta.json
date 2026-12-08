@@ -1,0 +1,63 @@
+{
+  "model_name": "logreg_word_char_balanced_c3",
+  "is_baseline": false,
+  "spec": {
+    "model_name": "logreg_word_char_balanced_c3",
+    "is_baseline": false,
+    "model_type": "logistic_regression",
+    "feature_mode": "word_char",
+    "preprocess_mode": "raw",
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "char_ngram_range": [
+      3,
+      5
+    ],
+    "C": 3.0,
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "min_df": 1,
+    "sublinear_tf": true
+  },
+  "seed": 42,
+  "assignments_sha256": "2b293ea49b51f15f2148f95c90d7ae3f9ad3cf275bcd064688d39050da3e7887",
+  "label_mapping": {
+    "0": "ham",
+    "1": "spam"
+  },
+  "positive_label": "spam",
+  "positive_label_id": 1,
+  "positive_proba_index": 1,
+  "score_scale": "uncalibrated_predict_proba_spam",
+  "default_threshold": 0.5,
+  "threshold": 0.361268,
+  "comparison_rule": "spam_score >= threshold",
+  "selection_metric": "validation_average_precision_for_model_and_validation_f2_for_threshold",
+  "validation_ap": 0.990654,
+  "validation_at_default_threshold": {
+    "threshold": 0.5,
+    "precision": 0.958333,
+    "recall": 0.948454,
+    "f1": 0.953368,
+    "f2": 0.950413,
+    "fpr": 0.005908,
+    "tn": 673,
+    "fp": 4,
+    "fn": 5,
+    "tp": 92
+  },
+  "validation_at_selected_threshold": {
+    "threshold": 0.361268,
+    "precision": 0.921569,
+    "recall": 0.969072,
+    "f1": 0.944724,
+    "f2": 0.959184,
+    "fpr": 0.011817,
+    "tn": 669,
+    "fp": 8,
+    "fn": 3,
+    "tp": 94
+  }
+}

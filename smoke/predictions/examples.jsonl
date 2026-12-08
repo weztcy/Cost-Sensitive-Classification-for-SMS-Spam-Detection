@@ -1,0 +1,8 @@
+{"sms": "Your library books are due tomorrow.", "label": "spam", "spam_score": 0.14563532, "threshold": 0.130412}
+{"sms": "Hey, are we still meeting at 6pm near the station?", "label": "ham", "spam_score": 0.09958977, "threshold": 0.130412}
+{"sms": "CONGRATULATIONS! You have won a $500 gift voucher. Claim now at http://example.invalid/claim or call 0800-000-0000.", "label": "spam", "spam_score": 0.45527218, "threshold": 0.130412}
+{"sms": "congratulations! you have won a $500 gift voucher. claim now at http://example.invalid/claim or call 0800-000-0000.", "label": "spam", "spam_score": 0.45527218, "threshold": 0.130412}
+{"sms": "URGENT: Your mobile account bonus expires tonight! Text WIN to 80000 to unlock your free reward.", "label": "spam", "spam_score": 0.3282731, "threshold": 0.130412}
+{"sms": "Can you pick up some milk and bread on your way home?", "label": "ham", "spam_score": 0.07998532, "threshold": 0.130412}
+{"sms": "FREE entry into our weekly tech draw! Reply YES to 81111 (std msg rate applies).", "label": "spam", "spam_score": 0.22274597, "threshold": 0.130412}
+{"sms": "Ok, I will call you after the meeting ends.", "label": "ham", "spam_score": 0.10378472, "threshold": 0.130412}

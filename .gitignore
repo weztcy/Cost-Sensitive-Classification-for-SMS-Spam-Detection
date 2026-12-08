@@ -1,0 +1,54 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing, Linting & Coverage
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Temporary Browser Profiles & Caches
+_edge_tmp_profile/
+**/_edge_tmp_profile/
+.temp_edge_profile*/
+.temp*/
+.cache/
+catboost_info/
+
+# Heavy Model Weights & Dataset Blobs
+*.safetensors
+*.arrow
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5

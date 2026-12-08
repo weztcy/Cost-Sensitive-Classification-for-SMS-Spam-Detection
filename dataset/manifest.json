@@ -1,0 +1,19 @@
+{
+  "spec": {
+    "repo": "ucirvine/sms_spam",
+    "config": null,
+    "folder": "02_sms_spam",
+    "splits": [
+      "train"
+    ],
+    "columns": [
+      "sms",
+      "label"
+    ]
+  },
+  "revision": "cae486f927c250fe1d4a5b55f11357964ed1646c",
+  "rows": {
+    "train": 5574
+  },
+  "downloaded_at_utc": "2026-12-04T01:58:07.601331+00:00"
+}

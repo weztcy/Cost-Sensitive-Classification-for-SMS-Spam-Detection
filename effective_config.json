@@ -1,0 +1,53 @@
+{
+  "runtime": {
+    "python_version": "3.15.2",
+    "python_executable": "C:\\Users\\Dimas\\Downloads\\nlp\\nlp_projects\\dataset\\Cost-Sensitive Classification for SMS Spam Detection\\.venv\\Scripts\\python.exe",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "cpu_count_logical": 16,
+    "ram_total_gb": 15.86,
+    "compute_device": "cpu",
+    "packages": {
+      "datasets": "4.8.5",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "seed": 42,
+  "dataset": {
+    "path": "dataset",
+    "repo": "ucirvine/sms_spam",
+    "revision": "cae486f927c250fe1d4a5b55f11357964ed1646c",
+    "fingerprint": "0b3dd7fb55c07b4b",
+    "initial_rows": 5574
+  },
+  "split_reference": {
+    "assignments_file": "splits/assignments.jsonl",
+    "split_meta_file": "splits/split_meta.json",
+    "assignments_sha256": "2b293ea49b51f15f2148f95c90d7ae3f9ad3cf275bcd064688d39050da3e7887",
+    "retained_rows": 5159
+  },
+  "smoke_mode": false,
+  "subset_mode": false,
+  "subset_policy": "Full deduplicated splits (all retained rows).",
+  "active_example_ids": {
+    "train_count": 3611,
+    "validation_count": 774,
+    "test_count": 774,
+    "train_ids": "ALL_TRAIN_SPLIT",
+    "validation_ids": "ALL_VALIDATION_SPLIT",
+    "test_ids": "ALL_TEST_SPLIT"
+  },
+  "locked_selection": {
+    "baseline_model": "baseline_nb_word",
+    "selected_model": "logreg_word_char_balanced_c3",
+    "default_threshold": 0.5,
+    "selected_threshold": 0.361268,
+    "comparison_rule": "spam_score >= threshold",
+    "positive_class": "spam"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "generated_at_utc": "2026-12-04T07:34:58.408275+00:00",
+  "seed": 42,
+  "contract": {
+    "source_repo": "ucirvine/sms_spam",
+    "manifest_config": null,
+    "dataset_info_config": "plain_text",
+    "dataset_name": "sms_spam",
+    "revision": "cae486f927c250fe1d4a5b55f11357964ed1646c",
+    "downloaded_at_utc": "2026-12-04T01:58:07.601331+00:00",
+    "fingerprint": "0b3dd7fb55c07b4b",
+    "splits": [
+      "train"
+    ],
+    "columns": [
+      "sms",
+      "label"
+    ],
+    "features": {
+      "sms": "Value('string')",
+      "label": {
+        "names": [
+          "ham",
+          "spam"
+        ],
+        "positive_class": "spam",
+        "positive_id": 1
+      }
+    },
+    "initial_rows": 5574,
+    "contract_verified": true
+  },
+  "raw_stats": {
+    "total_rows": 5574,
+    "label_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "spam_prevalence": 0.134015,
+    "empty_raw_count": 0,
+    "empty_normalized_count": 0,
+    "char_length": {
+      "overall": {
+        "count": 5574,
+        "min": 2.0,
+        "p25": 35.0,
+        "median": 61.0,
+        "mean": 80.3658,
+        "p95": 160.0,
+        "max": 910.0
+      },
+      "ham": {
+        "count": 4827,
+        "min": 2.0,
+        "p25": 33.0,
+        "median": 52.0,
+        "mean": 71.3485,
+        "p95": 159.0,
+        "max": 910.0
+      },
+      "spam": {
+        "count": 747,
+        "min": 13.0,
+        "p25": 133.0,
+        "median": 149.0,
+        "mean": 138.6345,
+        "p95": 162.0,
+        "max": 223.0
+      }
+    },
+    "word_length": {
+      "overall": {
+        "count": 5574,
+        "min": 1.0,
+        "p25": 7.0,
+        "median": 12.0,
+        "mean": 15.5917,
+        "p95": 33.0,
+        "max": 171.0
+      },
+      "ham": {
+        "count": 4827,
+        "min": 1.0,
+        "p25": 7.0,
+        "median": 11.0,
+        "mean": 14.3041,
+        "p95": 33.0,
+        "max": 171.0
+      },
+      "spam": {
+        "count": 747,
+        "min": 2.0,
+        "p25": 22.0,
+        "median": 25.0,
+        "mean": 23.9116,
+        "p95": 31.0,
+        "max": 35.0
+      }
+    },
+    "surface_indicators": {
+      "overall": {
+        "total": 5574,
+        "counts": {
+          "has_digit": 1464,
+          "has_url": 153,
+          "has_phone": 604,
+          "has_email": 7,
+          "has_exclamation": 928,
+          "has_currency": 276
+        },
+        "proportions": {
+          "has_digit": 0.262648,
+          "has_url": 0.027449,
+          "has_phone": 0.10836,
+          "has_email": 0.001256,
+          "has_exclamation": 0.166487,
+          "has_currency": 0.049516
+        }
+      },
+      "ham": {
+        "total": 4827,
+        "counts": {
+          "has_digit": 756,
+          "has_url": 14,
+          "has_phone": 4,
+          "has_email": 1,
+          "has_exclamation": 562,
+          "has_currency": 19
+        },
+        "proportions": {
+          "has_digit": 0.156619,
+          "has_url": 0.0029,
+          "has_phone": 0.000829,
+          "has_email": 0.000207,
+          "has_exclamation": 0.116428,
+          "has_currency": 0.003936
+        }
+      },
+      "spam": {
+        "total": 747,
+        "counts": {
+          "has_digit": 708,
+          "has_url": 139,
+          "has_phone": 600,
+          "has_email": 6,
+          "has_exclamation": 366,
+          "has_currency": 257
+        },
+        "proportions": {
+          "has_digit": 0.947791,
+          "has_url": 0.186078,
+          "has_phone": 0.803213,
+          "has_email": 0.008032,
+          "has_exclamation": 0.48996,
+          "has_currency": 0.344043
+        }
+      }
+    }
+  },
+  "duplication_and_conflict_audit": {
+    "normalization_rule": "unicodedata.normalize('NFKC', text).casefold() + collapsed whitespace",
+    "unique_normalized_keys": 5159,
+    "extra_duplicate_rows": 415,
+    "multi_row_groups": 290,
+    "conflicting_label_groups_count": 0,
+    "conflicting_label_groups": [],
+    "excluded_by_reason": {
+      "duplicate_normalized_text": 415
+    },
+    "near_template_audit": {
+      "template_rule": "normalize_key with URL -> <url>, email -> <email>, phone -> <phone>, digits -> <num>",
+      "unique_template_keys": 5137,
+      "multi_variant_template_families": 17,
+      "extra_template_variants": 22,
+      "spam_template_families": 17,
+      "ham_template_families": 0,
+      "cross_split_template_families": 9,
+      "generalization_note": "Exact normalized-text grouping removes 415 duplicate rows, but 17 spam template families (22 extra variants) differ only by rotated numbers, codes, or URLs. Because exact-key grouping can place different numeric variants of the same campaign across splits, measured test performance on known campaign templates may slightly overestimate generalization to completely novel spam phrasing."
+    }
+  },
+  "split_audit": {
+    "final_retained_rows": 5159,
+    "overlap_across_splits": {
+      "train_validation": 0,
+      "train_test": 0,
+      "validation_test": 0
+    },
+    "splits": {
+      "train": {
+        "total": 3611,
+        "ham": 3162,
+        "spam": 449,
+        "spam_prevalence": 0.124342,
+        "target_ratio": 0.7,
+        "actual_ratio": 0.699942,
+        "ratio_deviation": -5.8e-05,
+        "char_length_stats": {
+          "count": 3611,
+          "min": 2.0,
+          "p25": 36.0,
+          "median": 61.0,
+          "mean": 78.8568,
+          "p95": 160.0,
+          "max": 910.0
+        }
+      },
+      "validation": {
+        "total": 774,
+        "ham": 677,
+        "spam": 97,
+        "spam_prevalence": 0.125323,
+        "target_ratio": 0.15,
+        "actual_ratio": 0.150029,
+        "ratio_deviation": 2.9e-05,
+        "char_length_stats": {
+          "count": 774,
+          "min": 6.0,
+          "p25": 35.0,
+          "median": 61.0,
+          "mean": 79.7817,
+          "p95": 159.0,
+          "max": 593.0
+        }
+      },
+      "test": {
+        "total": 774,
+        "ham": 678,
+        "spam": 96,
+        "spam_prevalence": 0.124031,
+        "target_ratio": 0.15,
+        "actual_ratio": 0.150029,
+        "ratio_deviation": 2.9e-05,
+        "char_length_stats": {
+          "count": 774,
+          "min": 2.0,
+          "p25": 35.0,
+          "median": 60.0,
+          "mean": 79.354,
+          "p95": 160.69999999999982,
+          "max": 446.0
+        }
+      }
+    },
+    "assignments_sha256": "2b293ea49b51f15f2148f95c90d7ae3f9ad3cf275bcd064688d39050da3e7887"
+  },
+  "filtering_rules": [
+    "Exclude groups whose normalized key maps to conflicting labels (0 rows removed).",
+    "Exclude empty normalized messages (0 rows removed).",
+    "Keep earliest deterministic representative per identical normalized-text group; exclude 415 extra duplicate rows from training/tuning/evaluation."
+  ]
+}

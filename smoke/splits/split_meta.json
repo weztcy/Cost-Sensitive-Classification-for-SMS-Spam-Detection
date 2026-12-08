@@ -1,0 +1,77 @@
+{
+  "seed": 42,
+  "assignments_file": "splits/assignments.jsonl",
+  "assignments_sha256": "2b293ea49b51f15f2148f95c90d7ae3f9ad3cf275bcd064688d39050da3e7887",
+  "id_source": "generated:source_split-row_index",
+  "deduplication_policy": "Group all rows by Unicode NFKC + casefold + collapsed whitespace key; exclude conflicting-label groups before splitting; retain one deterministic representative (earliest row_index) per identical group to prevent duplicate weighting distortion in TF-IDF vocabulary, model training, and evaluation.",
+  "target_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "counts": {
+    "raw_total": 5574,
+    "unique_groups": 5159,
+    "retained_representatives": 5159,
+    "excluded_total": 415,
+    "excluded_by_reason": {
+      "duplicate_normalized_text": 415
+    }
+  },
+  "splits": {
+    "train": {
+      "total": 3611,
+      "ham": 3162,
+      "spam": 449,
+      "spam_prevalence": 0.124342,
+      "target_ratio": 0.7,
+      "actual_ratio": 0.699942,
+      "ratio_deviation": -5.8e-05,
+      "char_length_stats": {
+        "count": 3611,
+        "min": 2.0,
+        "p25": 36.0,
+        "median": 61.0,
+        "mean": 78.8568,
+        "p95": 160.0,
+        "max": 910.0
+      }
+    },
+    "validation": {
+      "total": 774,
+      "ham": 677,
+      "spam": 97,
+      "spam_prevalence": 0.125323,
+      "target_ratio": 0.15,
+      "actual_ratio": 0.150029,
+      "ratio_deviation": 2.9e-05,
+      "char_length_stats": {
+        "count": 774,
+        "min": 6.0,
+        "p25": 35.0,
+        "median": 61.0,
+        "mean": 79.7817,
+        "p95": 159.0,
+        "max": 593.0
+      }
+    },
+    "test": {
+      "total": 774,
+      "ham": 678,
+      "spam": 96,
+      "spam_prevalence": 0.124031,
+      "target_ratio": 0.15,
+      "actual_ratio": 0.150029,
+      "ratio_deviation": 2.9e-05,
+      "char_length_stats": {
+        "count": 774,
+        "min": 2.0,
+        "p25": 35.0,
+        "median": 60.0,
+        "mean": 79.354,
+        "p95": 160.69999999999982,
+        "max": 446.0
+      }
+    }
+  }
+}
